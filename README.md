@@ -4,6 +4,8 @@ LSPosed 模块（Modern Xposed API，libxposed API 101–102）。让不支持�
 
 ## 适用条件
 
+只支持 HyperOS 系列系统。模块依赖 HyperOS 私有的勿扰接口（`ExtraNotificationManager`、`ZenModeStubImpl` 发出的 `ZEN_RULE_CHANGED` 广播）；MIUI、类原生和其他厂商的系统不支持路径 B，模块不会生效。
+
 三个条件同时满足时模块才接管，否则一律走 App 原来的逻辑：
 
 - 手机系统支持路径 B：`ZenModeSyncHelper.isSupportZenSyncRom` 返回 true。只有 Android 15 及以上的 HyperOS 才有路径 B，所以 `minSdk` 是 35。结果只查一次，之后用缓存。
