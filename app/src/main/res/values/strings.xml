@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Mi Health Zen Sync</string>
-    <string name="module_description">在支持勿扰规则同步（路径 B）的 HyperOS 上，为不支持规则同步（能力位 4）的手表显示勿扰同步入口，并通过 2/23 同步勿扰开关。</string>
+    <string name="module_description">让不支持勿扰规则同步的小米手表也能在小米运动健康中开启勿扰同步</string>
 </resources>
